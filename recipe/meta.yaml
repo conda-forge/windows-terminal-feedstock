@@ -1,5 +1,5 @@
 {% set name = "windows-terminal" %}
-{% set version = "1.25.3131.0" %}
+{% set version = "1.25.3521.0" %}
 
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   - url: https://github.com/microsoft/terminal/releases/download/v{{ version }}/Microsoft.WindowsTerminal_{{ version }}_x64.zip
-    sha256: 273d6f1502eca1b5bd95c43f5d4d7ec72cc503df340102f8659717e5bead3437
+    sha256: cb1628dab101d77713bbe180d53fdb8b47caedb42172cc0c4e02f45658091d21
   - url: https://raw.githubusercontent.com/microsoft/terminal/v{{ version }}/LICENSE
     sha256: 5d177f23ecfeb0ea8e050b6a5a16355e1ae9a0b286436ca8f83ed08b3795be6b
   - url: https://raw.githubusercontent.com/microsoft/terminal/v{{ version }}/NOTICE.md
